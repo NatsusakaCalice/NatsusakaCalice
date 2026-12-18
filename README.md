@@ -22,11 +22,11 @@ architecture, search engines, and AI applications.
 <a href="https://natsusaka.dev">
   <img src="https://img.shields.io/badge/Blog-282828?style=flat-square&logo=nextdotjs&logoColor=white" alt="Blog" />
 </a>
-<a href="https://github.com/Natsusaka0505">
-  <img src="https://img.shields.io/github/followers/Natsusaka0505?style=flat-square&logo=github&label=Followers" alt="GitHub Followers" />
+<a href="https://github.com/NatsusakaCalice">
+  <img src="https://img.shields.io/github/followers/NatsusakaCalice?style=flat-square&logo=github&label=Followers" alt="GitHub Followers" />
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=Natsusaka0505&style=flat-square&color=8ec07c&label=Profile+Views" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=NatsusakaCalice&style=flat-square&color=8ec07c&label=Profile+Views" alt="Profile Views" />
 
 <br clear="right" />
 
@@ -81,10 +81,10 @@ architecture, search engines, and AI applications.
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [Natsusaka-search](https://github.com/Natsusaka0505/Natsusaka-search) | Search engine and Retrieval-Augmented Generation (RAG) application | Go, Elasticsearch, PostgreSQL |
+| [Natsusaka-search](https://github.com/NatsusakaCalice/Natsusaka-search) | Search engine and Retrieval-Augmented Generation (RAG) application | Go, Elasticsearch, PostgreSQL |
 | [Natsusaka-blog](https://natsusaka.dev) | Personal blog for technical articles, development notes, and creative projects | Next.js, MDX, Docker |
 | Tracklo | Project and task management system with interactive boards | Next.js, Redux |
-| [The Drowned Dream](https://github.com/Natsusaka0505/The-Drowned-Dream) | Lovecraftian underwater Metroidvania developed during Faust Game Jam 2026 | Unity, C# |
+| [The Drowned Dream](https://github.com/NatsusakaCalice/The-Drowned-Dream) | Lovecraftian underwater Metroidvania developed during Faust Game Jam 2026 | Unity, C# |
 
 ---
 
@@ -104,12 +104,12 @@ architecture, search engines, and AI applications.
 <div align="center">
   <img
     width="45%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Natsusaka0505&theme=gruvbox"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NatsusakaCalice&theme=gruvbox"
     alt="GitHub Stats"
   />
   <img
     width="45%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Natsusaka0505&theme=gruvbox"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NatsusakaCalice&theme=gruvbox"
     alt="Top Languages"
   />
 </div>
@@ -117,7 +117,7 @@ architecture, search engines, and AI applications.
 <div align="center">
   <img
     width="91%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Natsusaka0505&theme=gruvbox"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NatsusakaCalice&theme=gruvbox"
     alt="Contribution Graph"
   />
 </div>
